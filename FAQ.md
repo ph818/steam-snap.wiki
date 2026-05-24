@@ -134,6 +134,12 @@ Currently, the channels are `oibaf-latest` (bleeding edge), `kisak-fresh` (new, 
 snap refresh gaming-graphics-core24 --channel <channel>
 ```
 
+To find what version of the [gaming-graphics-core24 Snap][gaminggraphics] you have, use the following command:
+
+```shell
+snap info gaming-graphics-core24
+```
+
 # How do I use MangoHUD?
 
 **MangoHUD support is experimental** and will likely only work with **OpenGL** games. *Please do not open issues relating solely to MangoHUD compatibility.*
